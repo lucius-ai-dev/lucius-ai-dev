@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="52" viewBox="0 0 340 52" role="img" aria-labelledby="title">
+  <title id="title">Hi, I'm Lucius 👋</title>
+  <style>
+    .greeting { fill: #8268a2; font: bold 30px ui-monospace, monospace; }
+    @media (prefers-color-scheme: dark) { .greeting { fill: #c8b6dd; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: type 1.7s steps(16, end) both; }
+      @keyframes type { from { width: 0; } to { width: 340px; } }
+    }
+  </style>
+  <defs><clipPath id="line"><rect class="reveal" width="340" height="52"/></clipPath></defs>
+  <text x="170" y="36" text-anchor="middle" class="greeting" clip-path="url(#line)">Hi, I'm Lucius 👋</text>
+</svg>

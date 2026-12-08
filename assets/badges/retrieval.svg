@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="191" height="24" viewBox="0 0 191 24" role="img"><title>MCP, RAG, BM25, RRF</title><g text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="12" fill="#faf5ff">
+<rect x="0.5" y="1.5" width="41" height="21" rx="5" fill="#36313d" stroke="#8d7e9e"/><text x="21.0" y="16.5">MCP</text>
+<rect x="47.5" y="1.5" width="41" height="21" rx="5" fill="#36313d" stroke="#8d7e9e"/><text x="68.0" y="16.5">RAG</text>
+<rect x="94.5" y="1.5" width="49" height="21" rx="5" fill="#36313d" stroke="#8d7e9e"/><text x="119.0" y="16.5">BM25</text>
+<rect x="149.5" y="1.5" width="41" height="21" rx="5" fill="#36313d" stroke="#8d7e9e"/><text x="170.0" y="16.5">RRF</text></g></svg>
