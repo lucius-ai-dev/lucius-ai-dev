@@ -6,6 +6,12 @@
   让普通人看懂 AI，让小企业用上 AI。
 </p>
 
+<p align="center">
+  <a href="https://www.douyin.com/user/MS4wLjABAAAASoxkgcmnXTOOkQosWmzXVn4-I1i2rpXi7eZKNGsGTdwBNEkauH7pIRNCehLDSN9y">抖音</a> /
+  <a href="https://www.xiaohongshu.com/user/profile/6ae4d409000000000500c800">小红书</a>
+  同名：卢修斯Lucius
+</p>
+
 <h2>项目与资源</h2>
 
 <h3>AI 应用开发</h3>
