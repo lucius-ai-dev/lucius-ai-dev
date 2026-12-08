@@ -24,7 +24,9 @@
 <p>探索实用、有趣的日常小工具。后续更新。</p>
 
 <h3>开源 Skill</h3>
-<p>分享经过实践验证的工作流与脚本。首个 Skill 正在做公开前整理。</p>
+<ul>
+  <li><a href="https://github.com/lucius-ai-dev/lucius-sticker">微信表情制作 Skill</a>：从已有角色图开始，完成静态处理、轻动效与关键帧合成、规格检查和投稿素材打包。</li>
+</ul>
 
 <h2>项目中用到的技术</h2>
 
