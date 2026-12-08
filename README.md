@@ -8,6 +8,8 @@
 
 <h2>项目与资源</h2>
 
+<p>教程与工具下载：<a href="https://rcn2g3b8ajfq.feishu.cn/wiki/ZikDwtRMXiUFoTkQ82CcTF4WnHc">AI 实践与工具库（飞书）</a></p>
+
 <h3>AI 应用开发</h3>
 <ul>
   <li><a href="https://github.com/lucius-ai-dev/ai-hair-salon-agent">门店预约助手</a>：用自然语言选发型师、查改预约，系统会核对排班，避免重复预约。</li>
